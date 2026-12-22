@@ -131,6 +131,10 @@ references for this reason.
 regression of |û(k, t)| over the early linear-growth window, for the
 dominant Fourier modes, and compares the fitted rate against λ₊(k) from the
 closed-form dispersion relation.
+The dominant wavenumber is the largest-amplitude Fourier mode of the final
+pattern (`diagnostics.dominant_wavenumber`, k = 0 masked); reported
+percentage errors are relative errors in wavenumber with the analytic
+reference as denominator (5.66% against k*, 28.62% against the onset k_c).
 
 ## Default parameter set
 
