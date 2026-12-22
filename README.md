@@ -119,8 +119,13 @@ where T = tr(J), Δ = det(J), and M = D_v J₁₁ + D_u J₂₂. Diffusion-drive
 (T < 0, Δ > 0) while diffusion destabilizes it at finite k (M > 0 and
 M² > 4 D_u D_v Δ) — the four conditions checked by `lsa.turing_conditions`.
 
-**Critical wavenumber.** k_c² = M / (2 D_u D_v) maximizes the growth rate
-λ₊(k), and this is the wavenumber DNS is expected to select.
+**Critical wavenumber.** k_c² = M / (2 D_u D_v) minimises B(k) and is the
+critical wavenumber at the Turing onset. Away from onset it is *not* the
+fastest-growing mode: since A(k) decreases with k, the maximiser of λ₊(k)
+shifts to smaller k. For the default parameters k_c ≈ 0.622 (λ₊ ≈ 0.305),
+whereas the true maximiser is k* ≈ 0.421 (λ₊ ≈ 0.411), and the DNS selects
+the latter. `run_validation.py` reports the wavelength error against both
+references for this reason.
 
 **DNS validation.** `diagnostics.mode_growth_rates` performs a log-linear
 regression of |û(k, t)| over the early linear-growth window, for the
